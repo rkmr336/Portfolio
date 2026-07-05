@@ -193,7 +193,7 @@ export default function Hero() {
                 style={{ position: "absolute", inset: "5px", borderRadius: "50%", overflow: "hidden", background: "#0b1120", border: "2px solid rgba(255,255,255,0.06)" }}
               >
                 <img
-                  src="/profile.jpg"
+                  src="/Profile.jpg"
                   alt="Rohit Kumar"
                   style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", borderRadius: "50%", display: "block" }}
                 />
