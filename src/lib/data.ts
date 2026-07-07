@@ -64,18 +64,18 @@ export const experienceList = [
 
 export const projectsList = [
   {
-    title: "PlaceHub (Placement Portal)",
-    description: "[Implemented JWT-based role authentication for Students, Recruiters, and Administrators, ensuring secure access control andpreventing unauthorized logins across the platform ,Designed real-time dashboards to monitor placement activity and recruitment analytics, significantly reducing manual trackingeffort]",
-    link: "https://placement-portal-uopm.vercel.app",
-    github: "https://github.com/rkmr336/PulseDesk",
-    tags: ["React", "Node.js", "MongoDB"]
-  },
-  {
     title: "Mart 99 (Full-Stack E-Commerce Platform)",
     description: "[Developed and launched a responsive grocery e-commerce platform with secure authentication, cart management, and real-timeinventory sync for a local delivery service covering 8 villages.Integrated Firebase Authentication and Cloud Firestore, enabling seamless login, order processing, and real-time data sync with zero downtime post-deployment.Built an admin das]",
     link: "https://mart-99.vercel.app",
     github: "https://github.com/rkmr336/mart-99",
     tags: ["Next.js", "TypeScript", "PostgreSQL"]
+  },
+  {
+    title: "PlaceHub (Placement Portal)",
+    description: "[Implemented JWT-based role authentication for Students, Recruiters, and Administrators, ensuring secure access control andpreventing unauthorized logins across the platform ,Designed real-time dashboards to monitor placement activity and recruitment analytics, significantly reducing manual trackingeffort]",
+    link: "https://placement-portal-uopm.vercel.app",
+    github: "https://github.com/rkmr336/PulseDesk",
+    tags: ["React", "Node.js", "MongoDB"]
   },
   {
     title: "PulseDesk ",
