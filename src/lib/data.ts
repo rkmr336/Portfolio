@@ -74,7 +74,7 @@ export const projectsList = [
     title: "PlaceHub (Placement Portal)",
     description: "Implemented JWT-based role authentication for Students, Recruiters, and Administrators, ensuring secure access control andpreventing unauthorized logins across the platform ,Designed real-time dashboards to monitor placement activity and recruitment analytics, significantly reducing manual trackingeffort.",
     link: "https://placement-portal-uopm.vercel.app",
-    github: "https://github.com/rkmr336/PulseDesk",
+    github: "https://github.com/rkmr336/placement-portal",
     tags: ["React", "Node.js", "MongoDB"]
   },
   {
