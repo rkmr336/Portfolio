@@ -81,8 +81,8 @@ export const projectsList = [
     title: "Fake News Detection",
     description: "Fake News Detection is a Machine Learning and NLP-based web application that analyzes news articles and predicts whether they are Real or Fake. It uses text preprocessing and a trained classification model to provide fast, accurate, and user-friendly predictions through an interactive web interface.",
     link: "https://fake-news-detection-eight-alpha.vercel.app",
-    github: "https://github.com/rkmr336/PulseDesk",
-    tags: ["CSS", "HTML", "JavaScript","Python"]
+    github: "https://github.com/rkmr336/Fake-News-Detection",
+    tags: ["CSS", "HTML", "JavaScript", "Typescript"]
   }
 ];
 
