@@ -2,7 +2,7 @@ export const personalInfo = {
   name: "Rohit Kumar",
   title: "Full Stack Developer & AI/ML Engineer",
   education: "B.Tech CSE — Maharana Institute of Professional Studies, Kanpur(2023-2027)",
-  email: "rk7739484@gmail.com",
+  email: "rohitkumardev53@gmail.com",
   phone: "+91 9341331593",
   location: "Kanpur, Uttar Pradesh, India",
   photoUrl: "/Profile.jpg",
