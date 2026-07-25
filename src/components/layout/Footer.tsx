@@ -19,10 +19,8 @@ const footerLinks = [
 ];
 
 const socialItems = [
-  { name: "GitHub",   href: "https://github.com/rk773",                    icon: <GithubIcon /> },
-  { name: "LinkedIn", href: "https://linkedin.com/in/rk773",  icon: <span style={{ fontSize: "11px", fontWeight: 800 }}>in</span> },
-  { name: "YouTube",  href: "#",                                           icon: <span style={{ fontSize: "11px" }}>▶</span> },
-  { name: "X",        href: "#",                             icon: <span style={{ fontSize: "11px", fontWeight: 900 }}>𝕏</span> },
+  { name: "GitHub",  href: "https://github.com/rkmr336",icon: <GithubIcon /> },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/rohit-kumar-971baa314/",  icon: <span style={{ fontSize: "11px", fontWeight: 800 }}>in</span> },
 ];
 
 export default function Footer() {
