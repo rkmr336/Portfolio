@@ -22,8 +22,8 @@ const categoryColors: Record<string, { from: string; to: string; glow: string }>
 };
 
 const extraTech = [
-  "MySQL", "Prisma", "Drizzle ORM", "REST APIs", "JWT Auth",
-  "GitHub Actions", "Postman", "VS Code", "Figma",
+  "MySQL","MongoDB","REST APIs", "JWT Auth",
+  "GitHub Actions","Git", "Vercel","Excel",
   "DSA", "OOP", "Computer Networks",
 ];
 
