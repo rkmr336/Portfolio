@@ -104,10 +104,10 @@ export default function Footer() {
         }}>
           <p>© {year} {personalInfo.name}. All rights reserved.</p>
           <p>
-            Built By{" "}
+            Built By{":"}
             <span style={{ color: "rgba(167,139,250,0.9)" }}>Next.js 16</span> &middot;{" "}
             <span style={{ color: "rgba(96,165,250,0.9)" }}>TypeScript</span> &middot;{" "}
-            <span style={{ color: "rgba(34,211,238,0.9)" }}>Tailwind CSS</span> &middot;{" "}
+            <span style={{ color: "rgba(34,211,238,0.9)" }}>Tailwind CSS</span>
             
           </p>
         </div>
