@@ -5,7 +5,7 @@ export const personalInfo = {
   email: "rohitkumardev53@gmail.com",
   phone: "+91 9341331593",
   location: "Kanpur, Uttar Pradesh, India",
-  photoUrl: "/Profile.jpg",
+  photoUrl: "/photo.jpg",
   bio: "Passionate Full Stack Developer & AI/ML enthusiast building innovative digital solutions. Skilled in modern web technologies and hackathon projects, solving real-world problems with clean and efficient code."
 };
 
