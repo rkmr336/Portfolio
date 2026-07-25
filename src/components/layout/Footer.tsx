@@ -108,7 +108,7 @@ export default function Footer() {
             <span style={{ color: "rgba(167,139,250,0.9)" }}>Next.js 16</span> &middot;{" "}
             <span style={{ color: "rgba(96,165,250,0.9)" }}>TypeScript</span> &middot;{" "}
             <span style={{ color: "rgba(34,211,238,0.9)" }}>Tailwind CSS</span> &middot;{" "}
-            <span style={{ color: "rgba(249,168,212,0.9)" }}>Framer Motion</span>
+            
           </p>
         </div>
       </div>
