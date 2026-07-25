@@ -195,7 +195,7 @@ export default function Hero() {
                 <img
                   src="/Profile.jpg"
                   alt="Rohit Kumar"
-                  style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center", borderRadius: "50%", display: "block" }}
+                  style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center top", borderRadius: "50%", display: "block" }}
                 />
               </motion.div>
             </div>
