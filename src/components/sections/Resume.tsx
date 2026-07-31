@@ -5,7 +5,7 @@ export default function Resume() {
     <section id="resume" className="py-20">
       <div className="max-w-6xl mx-auto px-4 text-center">
         <a
-          href="/RResume.pdf"
+          href="/Rohit_B_Tech_2027.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-block px-8 py-4 rounded-xl font-semibold text-white transition-all duration-300 hover:scale-105"
