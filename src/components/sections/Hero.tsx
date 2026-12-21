@@ -147,7 +147,7 @@ export default function Hero() {
                 <GithubIcon /> GitHub
               </motion.a>
               <motion.a
-                href="/Rohit_B_Tech_2027.pdf"
+                href="/Rohit_Resume.pdf"
                 target="_blank" rel="noopener noreferrer"
                 className="btn-outline"
                 whileHover={{ scale: 1.04, y: -2 }}
