@@ -24,7 +24,7 @@ export const socialLinks = [
 export const statistics = [
   { label: "Projects Completed", value: "2+" },
   { label: "Hackathons", value: "1+" },
-  { label: "GitHub Repos", value: "5+" },
+  { label: "GitHub Repos", value: "10+" },
   { label: "Certifications", value: "5+" }
 ];
 
